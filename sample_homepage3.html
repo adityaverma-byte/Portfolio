@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Verma | AI &amp; ML Undergraduate | Python Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        mono: ['Space Mono', 'monospace'],
+                    },
+                    colors: {
+                        brand: {
+                            coral: '#E05A47',
+                            teal: '#2C8C94',
+                            ochre: '#D49B35',
+                            dark: '#111113',
+                            gray: '#71717A',
+                            light: '#F8FAFC',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-brand-dark font-sans antialiased selection:bg-brand-coral/20">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 border-b border-gray-100 bg-white/95 backdrop-blur-md">
+        <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+            <a href="#home" class="text-xl font-bold tracking-tight text-brand-dark">
+                Aditya Verma<span class="text-brand-coral">.</span>
+            </a>
+
+            <nav class="hidden items-center gap-7 text-sm font-medium text-brand-gray md:flex">
+                <a href="#about" class="transition hover:text-brand-dark">About</a>
+                <a href="#education" class="transition hover:text-brand-dark">Education</a>
+                <a href="#skills" class="transition hover:text-brand-dark">Skills</a>
+                <a href="#projects" class="transition hover:text-brand-dark">Projects</a>
+                <a href="#certifications" class="transition hover:text-brand-dark">Certifications</a>
+                <a href="#contact" class="transition hover:text-brand-dark">Contact</a>
+                <a href="https://drive.google.com/file/d/1QoSiHygqbq0VEDMWoroWUgrUduzB93FR/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+                   class="rounded-full border-2 border-brand-dark px-4 py-1.5 text-xs font-bold text-brand-dark transition hover:bg-brand-dark hover:text-white">
+                    Resume
+                </a>
+            </nav>
+
+            <button id="menu-btn" class="p-1 text-brand-dark md:hidden" aria-label="Toggle Menu">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <nav id="mobile-menu" class="hidden border-t border-gray-100 bg-white px-6 py-4 md:hidden">
+            <div class="flex flex-col gap-3 text-sm font-medium">
+                <a href="#about" class="mobile-link py-2 text-brand-gray">About</a>
+                <a href="#education" class="mobile-link py-2 text-brand-gray">Education</a>
+                <a href="#skills" class="mobile-link py-2 text-brand-gray">Skills</a>
+                <a href="#projects" class="mobile-link py-2 text-brand-gray">Projects</a>
+                <a href="#certifications" class="mobile-link py-2 text-brand-gray">Certifications</a>
+                <a href="#contact" class="mobile-link py-2 text-brand-gray">Contact</a>
+                <a href="https://drive.google.com/file/d/1QoSiHygqbq0VEDMWoroWUgrUduzB93FR/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-brand-dark py-2.5 text-center font-bold text-white">Resume (PDF)</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sticky Full-View Split-Face Artwork (Uncovered, stays behind as you scroll up) -->
+        <section id="home" class="sticky top-16 z-0 h-[calc(100vh-4rem)] w-full overflow-hidden bg-white">
+            <div id="hero-art"
+                 class="h-full w-full bg-contain bg-center bg-no-repeat transition-transform duration-150 will-change-transform md:bg-cover"
+                 style="background-image: url('static/bg1.png');">
+            </div>
+
+            <!-- Subtle scroll cue at bottom -->
+            <a href="#about" aria-label="Scroll to content"
+               class="absolute bottom-6 left-1/2 -translate-x-1/2 rounded-full border border-gray-200 bg-white/90 px-4 py-1.5 text-xs font-semibold text-brand-dark shadow-sm backdrop-blur-sm transition hover:border-brand-coral hover:text-brand-coral">
+                Scroll down ↓
+            </a>
+        </section>
+
+        <!-- Sliding Content Sheet (covers the background image as you scroll up) -->
+        <div class="relative z-10 rounded-t-3xl bg-white shadow-[0_-20px_50px_rgba(0,0,0,0.12)]">
+
+            <!-- About / Intro Section (moved off the artwork) -->
+            <section id="about" class="border-b border-gray-100 bg-white py-16 md:py-20">
+                <div class="mx-auto max-w-6xl px-6">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 rounded-full border border-gray-200 bg-brand-light px-3.5 py-1.5 text-xs font-semibold text-brand-dark">
+                            <span class="h-2 w-2 rounded-full bg-brand-coral"></span>
+                            Based in Vadodara, Gujarat, India
+                        </div>
+
+                        <h1 class="mt-5 text-4xl font-bold tracking-tight text-brand-dark sm:text-5xl">
+                            Aditya Verma
+                        </h1>
+
+                        <p class="mt-3 text-lg font-medium text-brand-teal sm:text-xl">
+                            AI &amp; ML Undergraduate &bull; Business Analytics &bull; Python Developer
+                        </p>
+
+                        <p class="mt-4 max-w-2xl text-base leading-relaxed text-brand-gray">
+                            Pursuing a B.Tech in Artificial Intelligence &amp; Machine Learning at Parul University
+                            alongside a Diploma in Business Analytics (Expected Jan 2027). Dedicated to building
+                            Python solutions, structured data management, and operational analytics.
+                        </p>
+
+                        <div class="mt-7 flex flex-wrap gap-3">
+                            <a href="#projects" class="rounded-xl bg-brand-dark px-6 py-3 text-sm font-semibold text-white transition hover:bg-brand-coral">
+                                View Projects
+                            </a>
+                            <a href="https://drive.google.com/file/d/1QoSiHygqbq0VEDMWoroWUgrUduzB93FR/view?usp=sharing" target="_blank" rel="noopener noreferrer"
+                               class="rounded-xl border-2 border-brand-dark bg-white px-6 py-3 text-sm font-semibold text-brand-dark transition hover:bg-brand-dark hover:text-white">
+                                View Resume (PDF)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Educational Qualifications -->
+            <section id="education" class="border-b border-gray-100 bg-brand-light py-16">
+                <div class="mx-auto max-w-6xl px-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-coral">Education</span>
+                    <h2 class="mt-2 text-2xl font-bold text-brand-dark sm:text-3xl">Academic Qualifications</h2>
+
+                    <div class="mt-8 grid gap-6 md:grid-cols-2">
+                        <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition hover:border-brand-teal">
+                            <div class="flex items-start justify-between">
+                                <span class="rounded border border-gray-100 bg-brand-light px-2.5 py-1 text-xs font-semibold text-brand-teal">Expected 2029</span>
+                                <span class="text-xs font-medium text-brand-gray">B.Tech Degree</span>
+                            </div>
+                            <h3 class="mt-4 text-lg font-bold text-brand-dark">Bachelor of Technology (B.Tech) in AI &amp; ML</h3>
+                            <p class="text-sm font-medium text-brand-gray">Parul University, Vadodara</p>
+                            <p class="mt-3 text-sm leading-relaxed text-brand-gray">
+                                Focusing on AI algorithms, Machine Learning pipelines, Python programming, database engineering, and web development.
+                            </p>
+                        </div>
+
+                        <div class="rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition hover:border-brand-coral">
+                            <div class="flex items-start justify-between">
+                                <span class="rounded border border-gray-100 bg-brand-light px-2.5 py-1 text-xs font-semibold text-brand-coral">Expected Jan 2027</span>
+                                <span class="text-xs font-medium text-brand-gray">Diploma</span>
+                            </div>
+                            <h3 class="mt-4 text-lg font-bold text-brand-dark">Diploma in Business Analytics</h3>
+                            <p class="text-sm font-medium text-brand-gray">Parul University, Vadodara</p>
+                            <p class="mt-3 text-sm leading-relaxed text-brand-gray">
+                                Focusing on spreadsheet management, structured record-keeping, CSV data handling, and analytical reporting.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Technical Skills -->
+            <section id="skills" class="border-b border-gray-100 bg-white py-16">
+                <div class="mx-auto max-w-6xl px-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-teal">Capabilities</span>
+                    <h2 class="mt-2 text-2xl font-bold text-brand-dark sm:text-3xl">Technical Skills</h2>
+
+                    <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-5">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-brand-dark">Programming &amp; Web</h3>
+                            <div class="mt-3 flex flex-wrap gap-1.5">
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">Python</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">SQL</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">HTML/CSS</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-5">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-brand-dark">Data &amp; Analytics</h3>
+                            <div class="mt-3 flex flex-wrap gap-1.5">
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">MS Excel</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">Power BI</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">CSV Parsing</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">Record Keeping</span>
+                            </div>
+                        </div>
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-5">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-brand-dark">Tools &amp; Systems</h3>
+                            <div class="mt-3 flex flex-wrap gap-1.5">
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">Red Hat Linux</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">Git &amp; GitHub</span>
+                                <span class="rounded border border-gray-100 bg-white px-2.5 py-1 text-xs font-medium">VS Code</span>
+                            </div>
+                        </div>
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-5">
+                            <h3 class="text-xs font-bold uppercase tracking-wider text-brand-dark">Languages</h3>
+                            <div class="mt-3 space-y-1 text-xs font-medium text-brand-dark">
+                                <div>English <span class="text-brand-gray">(Professional)</span></div>
+                                <div>Hindi <span class="text-brand-gray">(Fluent)</span></div>
+                                <div>Gujarati <span class="text-brand-gray">(Fluent)</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section id="projects" class="border-b border-gray-100 bg-brand-light py-16">
+                <div class="mx-auto max-w-6xl px-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-coral">Selected Work</span>
+                    <h2 class="mt-2 text-2xl font-bold text-brand-dark sm:text-3xl">Projects &amp; Practical Experience</h2>
+
+                    <div class="mt-8 grid gap-6 md:grid-cols-3">
+                        <article class="flex flex-col rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1">
+                            <div class="text-xs font-semibold text-brand-teal">Personal Project (2026)</div>
+                            <h3 class="mt-3 text-lg font-bold text-brand-dark">Monthly Budget &amp; Expense App</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-brand-gray">
+                                Developed a structured expense-tracking application incorporating CSV data parsing, transaction log sorting, and category-based filtering.
+                            </p>
+                            <div class="mt-4 flex gap-1.5">
+                                <span class="rounded bg-brand-light px-2 py-0.5 text-xs text-brand-dark">Python</span>
+                                <span class="rounded bg-brand-light px-2 py-0.5 text-xs text-brand-dark">CSV Parsing</span>
+                            </div>
+                        </article>
+
+                        <article class="flex flex-col rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1">
+                            <div class="text-xs font-semibold text-brand-coral">Practical Experience (2026)</div>
+                            <h3 class="mt-3 text-lg font-bold text-brand-dark">HS Collections Brand Collateral</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-brand-gray">
+                                Coordinated layout specifications and prepared print-ready brand identity assets and visiting cards, ensuring high attention to detail.
+                            </p>
+                            <div class="mt-4 flex gap-1.5">
+                                <span class="rounded bg-brand-light px-2 py-0.5 text-xs text-brand-dark">Documentation</span>
+                                <span class="rounded bg-brand-light px-2 py-0.5 text-xs text-brand-dark">Layout</span>
+                            </div>
+                        </article>
+
+                        <article class="flex flex-col rounded-2xl border border-gray-100 bg-white p-6 shadow-sm transition duration-200 hover:-translate-y-1">
+                            <div class="text-xs font-semibold text-brand-ochre">Academic Project (2025)</div>
+                            <h3 class="mt-3 text-lg font-bold text-brand-dark">Vegetable Export Analytics</h3>
+                            <p class="mt-2 flex-1 text-sm leading-relaxed text-brand-gray">
+                                Created a detailed analysis and dashboard of transport, export costs, and volume data using Excel and data reporting tools.
+                            </p>
+                            <div class="mt-4 flex gap-1.5">
+                                <span class="rounded bg-brand-light px-2 py-0.5 text-xs text-brand-dark">Excel</span>
+                                <span class="rounded bg-brand-light px-2 py-0.5 text-xs text-brand-dark">Analytics</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certifications -->
+            <section id="certifications" class="border-b border-gray-100 bg-white py-16">
+                <div class="mx-auto max-w-6xl px-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-teal">Milestones</span>
+                    <h2 class="mt-2 text-2xl font-bold text-brand-dark sm:text-3xl">Certifications &amp; Activities</h2>
+
+                    <div class="mt-6 grid gap-4 md:grid-cols-2">
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-4">
+                            <p class="text-sm font-bold text-brand-dark">Red Hat System Administration II (RH134 - RHA) Ver. 10</p>
+                            <p class="text-xs text-brand-gray">Sep 2026 &bull; 40 Credit Hours &bull; Red Hat Certificate of Attendance</p>
+                        </div>
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-4">
+                            <p class="text-sm font-bold text-brand-dark">Red Hat System Administration I (RH124 - RHA) Ver. 10</p>
+                            <p class="text-xs text-brand-gray">Sep 2026 &bull; 40 Credit Hours &bull; Red Hat Certificate of Attendance</p>
+                        </div>
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-4">
+                            <p class="text-sm font-bold text-brand-dark">Python Programming Course Certificate</p>
+                            <p class="text-xs text-brand-gray">May 2026 &bull; neo colab / iamneo (An NIIT Venture) &bull; Cert No: 30d27D73dN7509DP3BQ1</p>
+                        </div>
+                        <div class="rounded-xl border border-gray-100 bg-brand-light p-4">
+                            <p class="text-sm font-bold text-brand-dark">Vadodara Hackathon 6.0 Participant</p>
+                            <p class="text-xs text-brand-gray">Sep 2025 &bull; PIERC, Parul University</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="bg-brand-light py-16">
+                <div class="mx-auto max-w-6xl px-6">
+                    <div class="text-center">
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-coral">Connect</span>
+                        <h2 class="mt-2 text-2xl font-bold text-brand-dark sm:text-3xl">Contact Details</h2>
+                        <p class="mt-2 text-sm text-brand-gray">Let's collaborate or discuss analytical and AI/ML opportunities.</p>
+                    </div>
+
+                    <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                        <a href="mailto:aditya.vermabhuj@gmail.com" class="flex flex-col items-center rounded-xl border border-gray-100 bg-white p-5 text-center transition hover:border-brand-coral">
+                            <span class="text-xs font-bold uppercase text-brand-gray">Email</span>
+                            <span class="mt-2 break-all text-sm font-semibold text-brand-dark">aditya.vermabhuj@gmail.com</span>
+                        </a>
+
+                        <a href="tel:+919104143175" class="flex flex-col items-center rounded-xl border border-gray-100 bg-white p-5 text-center transition hover:border-brand-teal">
+                            <span class="text-xs font-bold uppercase text-brand-gray">Phone</span>
+                            <span class="mt-2 text-sm font-semibold text-brand-dark">+91 9104143175</span>
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/aditya-verma-295347378/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center rounded-xl border border-gray-100 bg-white p-5 text-center transition hover:border-brand-coral">
+                            <span class="text-xs font-bold uppercase text-brand-gray">LinkedIn</span>
+                            <span class="mt-2 text-sm font-semibold text-brand-dark">aditya-verma-295347378</span>
+                        </a>
+
+                        <a href="https://github.com/your-github-username" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center rounded-xl border border-gray-100 bg-white p-5 text-center transition hover:border-brand-ochre">
+                            <span class="text-xs font-bold uppercase text-brand-gray">GitHub</span>
+                            <span class="mt-2 text-sm font-semibold text-brand-dark">github.com/aditya-verma</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="border-t border-gray-100 bg-white py-8">
+                <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-6 text-xs text-brand-gray sm:flex-row">
+                    <p>&copy; <span id="year"></span> Aditya Verma. All rights reserved.</p>
+                    <p>Vadodara, Gujarat, India</p>
+                </div>
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Subtle zoom & fade on the artwork as you scroll up/down
+        const heroArt = document.getElementById('hero-art');
+        window.addEventListener('scroll', () => {
+            const scrolled = window.scrollY;
+            const maxScroll = window.innerHeight;
+            const progress = Math.min(scrolled / maxScroll, 1);
+
+            heroArt.style.transform = `scale(${1 + progress * 0.06})`;
+            heroArt.style.opacity = `${1 - progress * 0.35}`;
+        }, { passive: true });
+    </script>
+</body>
+</html>
